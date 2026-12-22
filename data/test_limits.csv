@@ -1,0 +1,4 @@
+test,lo,hi,fail_bin
+VTH_V,0.4,0.6,2
+IDSAT_UA,450,650,3
+ILEAK_NA,0,10,4

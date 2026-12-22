@@ -1,0 +1,5 @@
+param,value,lo,hi
+particle_adders,34,0,20
+etch_rate_nm_min,251.3,245,255
+uniformity_pct,2.1,0,3.0
+base_pressure_mtorr,0.8,0,1.0
